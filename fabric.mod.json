@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "bigwarp",
+  "version": "1.0.0",
+  "name": "BIG WARP",
+  "description": "Фиолетовое колесо телепортации",
+  "environment": "client",
+  "entrypoints": { "client": ["ru.bigwarp.BigWarp"] },
+  "depends": { "fabricloader": ">=0.19.3", "minecraft": "~26.2", "java": ">=25", "fabric-api": "*" }
+}
